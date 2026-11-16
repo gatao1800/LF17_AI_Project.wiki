@@ -24,7 +24,7 @@ Die Nutzeroberfläche soll barrierefrei und auf die jeweiligen Arbeitsprozesse d
 
 ### Umsetzung und Arbeit mit Systemen
 Die gesamte Anwendung soll lokal auf einem schulischen Barebone betrieben werden können. Die Verarbeitung der Inhalte muss daher auch ohne verfügbare Internetverbindung möglich sein. Für die KI-gestützte Synthese soll eine lokal installierte künstliche Intelligenz eingesetzt werden können. 
-Die Benutzeroberfläche für Lehrkräfte sollen Lösungen innerhalb eines dem Lehrer zugeordneten Kontos im Dokumentenverdichter gespeichert, geladen und exportiert werden können. Die langfristige Dokumentation soll dabei als MkDocs-Dokumentation verwaltet werden.
+Die Benutzeroberfläche für Lehrkräfte soll Lösungen innerhalb eines dem Lehrer zugeordneten Kontos im Dokumentenverdichter speichern, laden und exportieren können. Die langfristige Dokumentation soll dabei als MkDocs-Dokumentation verwaltet werden.
 Darüber hinaus soll eine automatische Schnittstelle zum schulischen DBMS vorgesehen werden. SQL-Befehle sollen direkt an das DBMS übergeben und dort ausgeführt werden können. Das Ergebnis beziehungsweise eine entsprechende Meldung soll dem Nutzer als Hinweis angezeigt werden.
 
 ### Dokumentation
