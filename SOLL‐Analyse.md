@@ -1,7 +1,9 @@
 # SOLL-Analyse
 ## Nutzergruppen
 Das System richtet sich an zwei wesentliche Nutzergruppen:
+
 Schülerinnen und Schüler, die Datenbankaufgaben bearbeiten, Lösungen erstellen und diese überprüfen lassen.
+
 Lehrkräfte, die Lösungen verwalten, bewerten, dokumentieren und das System langfristig für Unterrichts- und Arbeitsprozesse einsetzen.
 
 ## Schüler
