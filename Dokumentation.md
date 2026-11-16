@@ -6,14 +6,14 @@ Hier findet ihr eine einfache Navigation mit Inhaltsverzeichnis.
     - Projektziel
 - Planung
     - Zeitplan
-        - Sprints
-        - Meilensteine
+        - [Sprints](https://github.com/gatao1800/LF17_AI_Project/wiki/Sprints)
+        - [Meilensteine](https://github.com/gatao1800/LF17_AI_Project/wiki/Meilensteine)
     - Abbildungen
         - [Organigramm](https://github.com/gatao1800/LF17_AI_Project/blob/main/Organigramm.png)
     - [IST-Analyse](https://github.com/gatao1800/LF17_AI_Project/wiki/IST%E2%80%90Analyse!)
     - SOLL-Analyse
     - Rollen
-    - Verwendete Hard- und Software
+    - [Verwendete Hard- und Software](https://github.com/gatao1800/LF17_AI_Project/wiki/Hard%E2%80%90-und-Software)
 - Umsetzung
     - Lösungsansatz
     - Umsetzungsbeschreibung
