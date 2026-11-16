@@ -2,8 +2,8 @@ Willkommen auf der Startseite der Dokumentation.
 
 Hier findet ihr eine einfache Navigation mit Inhaltsverzeichnis.
 
-- Einleitung
-    - Projektziel
+- [Einleitung](https://github.com/gatao1800/LF17_AI_Project/wiki/Einleitung)
+    - [Projektziel](https://github.com/gatao1800/LF17_AI_Project/wiki/Projektziel)
 - Planung
     - Zeitplan
         - [Sprints](https://github.com/gatao1800/LF17_AI_Project/wiki/Sprints)
