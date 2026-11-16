@@ -21,7 +21,7 @@ Hier findet ihr eine einfache Navigation mit Inhaltsverzeichnis.
         - Probleme + Lösung
 - Fazit
     - IST-/SOLL-Vergleich
-    - Use-Case-Analyse
+    - [Use-Case-Analyse](https://github.com/gatao1800/LF17_AI_Project/wiki/Use%E2%80%90Case%E2%80%90Analyse)
     - Positives/Negatives
     - Arbeitsverteilung
 - Anhang
