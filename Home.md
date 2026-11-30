@@ -16,6 +16,7 @@ Hier findet ihr eine einfache Navigation mit Inhaltsverzeichnis.
     - [Verwendete Hard- und Software](https://github.com/gatao1800/LF17_AI_Project/wiki/Hard%E2%80%90-und-Software)
 - Umsetzung
     - Lösungsansatz
+    - [Gesprächsprotokolle](https://github.com/gatao1800/LF17_AI_Project/wiki/Gespr%C3%A4chsprotokolle)
     - Umsetzungsbeschreibung
         - [Versionierung](https://github.com/gatao1800/LF17_AI_Project/commits/main/)
         - Probleme + Lösung
