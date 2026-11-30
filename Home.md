@@ -15,9 +15,8 @@ Hier findet ihr eine einfache Navigation mit Inhaltsverzeichnis.
     - [Rollen](https://github.com/gatao1800/LF17_AI_Project/wiki/Rollen)
     - [Verwendete Hard- und Software](https://github.com/gatao1800/LF17_AI_Project/wiki/Hard%E2%80%90-und-Software)
 - Umsetzung
-    - Lösungsansatz
     - [Gesprächsprotokolle](https://github.com/gatao1800/LF17_AI_Project/wiki/Gespr%C3%A4chsprotokolle)
-    - Umsetzungsbeschreibung
+    - Lösungsbeschreibung
         - [Versionierung](https://github.com/gatao1800/LF17_AI_Project/commits/main/)
         - Probleme + Lösung
 - Fazit
@@ -25,4 +24,3 @@ Hier findet ihr eine einfache Navigation mit Inhaltsverzeichnis.
     - [Use-Case-Analyse](https://github.com/gatao1800/LF17_AI_Project/wiki/Use%E2%80%90Case%E2%80%90Analyse)
     - Positives/Negatives
     - Arbeitsverteilung
-- Anhang
