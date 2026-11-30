@@ -1,5 +1,7 @@
 # Gesprächsprotokolle
 
+Im Folgenden sind die Gesprächsprotokolle zwischen dem Product Owner und dem Stakeholder zu finden. Die Fragen kamen dabei von Seiten des Entwicklungsteams, während der Kunde Antwort lieferte. Dieses Protokoll wurde kontinuierlich erweitert und auf dem aktuellen Stand gehalten.
+
 | Datum | Frage | Antwort |
 | :---: | :---- | :------ |
 | 05.10.2026 | unterstützte Sprachen? | Deutsch, Englisch als Erweiterung |
